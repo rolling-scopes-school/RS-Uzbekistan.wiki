@@ -8,4 +8,6 @@ Welcome to the RS Uzbekistan wiki!
 
 ### JS code style [here](https://github.com/airbnb/javascript)
 
+### HTML/CSS style guide [here](http://codeguide.academy/html-css.html)
+
 ### Feedback [here](https://forms.gle/9kzbQ9QAsYirzufJ6)
