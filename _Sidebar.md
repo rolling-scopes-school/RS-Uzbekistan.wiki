@@ -6,4 +6,4 @@
 
 **[2. Layout](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/2.-Layout)**
 
-**[2. Layout](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/3.-Autocomplete)**
+**[3. Autocomplete](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/3.-Autocomplete)**
