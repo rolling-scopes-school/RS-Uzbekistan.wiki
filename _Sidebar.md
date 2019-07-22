@@ -10,4 +10,4 @@
 
 **[4. Codewars](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/4.-Codewars)**
 
-**[5. Javascript Classes & Inheritance](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/5.-Javascript-Classes-&-Inheritance)
+**[5. Javascript Classes & Inheritance](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/5.-Javascript-Classes-&-Inheritance)**
