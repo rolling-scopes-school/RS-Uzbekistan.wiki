@@ -20,6 +20,8 @@
 
 **[9. Cyclic menu](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/9.-Cyclic-menu)**
 
+**[10. Custom lodash tests](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/10.-Custom-lodash-tests)**
+
 ## Materials:
 **[Async](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/Async-programming)**
 
