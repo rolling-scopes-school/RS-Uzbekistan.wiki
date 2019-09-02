@@ -24,6 +24,8 @@
 
 **[11. NeutronMail](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/11.-NeutronMail)**
 
+**[12. Chat](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/12.-React-chat)**
+
 ## Materials:
 **[Async](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/Async-programming)**
 
