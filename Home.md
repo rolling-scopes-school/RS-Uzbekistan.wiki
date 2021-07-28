@@ -1,8 +1,8 @@
 Welcome to the RS Uzbekistan wiki!
 
-### Tasks and deadlines schedule [here](https://docs.google.com/spreadsheets/d/1aEH3n5z4OKAkGFmf_4NEksNZmX9DHkm-E3lOvqqEujQ/edit#gid=0)
+### Tasks and deadlines schedule [here](https://docs.google.com/spreadsheets/d/1F0jnNom9bWtWFli6IgLwyXUG6ZKp5RXZWmcHMRZhY_o/edit#gid=1123598596)
 
-### Score [here](http://app.rs.school/score?course=rs-uz-2019-q3)
+### Score [here](#)
 
 ### Git guidelines [here](https://github.com/rolling-scopes-school/lectures/blob/master/lectures/git.md)
 
@@ -10,4 +10,4 @@ Welcome to the RS Uzbekistan wiki!
 
 ### HTML/CSS style guide [here](http://codeguide.academy/html-css.html)
 
-### Feedback [here](https://forms.gle/9kzbQ9QAsYirzufJ6)
+### Feedback [here](#)
