@@ -6,7 +6,7 @@
 
 **[2. Deep Copy](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/2.-Deep-copy)**
 
-**[2. Compose](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/3.-Compose)**
+**[3. Compose](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/3.-Compose)**
 
 
 ## Materials:
