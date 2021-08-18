@@ -8,6 +8,9 @@
 
 **[3. Compose](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/3.-Compose)**
 
+**[4. JS Classes](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/5.-Javascript-Classes-&-Inheritance)**
+
+
 
 ## Materials:
 **[Async](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/Async-programming)**
