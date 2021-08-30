@@ -12,6 +12,8 @@
 
 **[5. Async JS](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/Async-JS)**
 
+**[6. Custom lodash](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/8.-Custom-Lodash)**
+
 
 
 ## Materials:
