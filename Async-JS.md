@@ -2,7 +2,8 @@
 
 ## Task
 - Find any free API with weather info (GET Request), City and temperature will be enough(some of them may ask you for logging to get token. Try to find something without request limits or with high limits) If somebody find something good - share it with a group :)
-- Create 3 functions (`getWeatherXmlHttpRequest`, `getWeatherPromise`, `getWeatherAsync`). Each function should return array of 3 arrays containing info as objects:
+- Create 3 functions (`getWeatherXmlHttpRequest`, `getWeatherPromise`, `getWeatherAsync`) [NOTE!!!] Each function is doing WHOLE process and they are INDEPENDENT, so you may run them in parallel. You are creating 3 functions that are doing SAME job but with different implementation. Consider it as you are solving one task in 3 different ways.
+- Each function should return array of 3 arrays containing info as objects:
 1. 3 constant cities (New York, Paris, Sidney);
 2. 1 city (Tashkent);
 3. 1 of 3 cities where request will be executed FASTER (Minsk, Moscow, Kyiv, means if request for Minsk took 1s, for Kyiv - 1.5s, for Moscow - 2s - Minsk should be chosen);
