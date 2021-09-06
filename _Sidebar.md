@@ -14,7 +14,7 @@
 
 **[6. Custom lodash](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/8.-Custom-Lodash)**
 
-
+**[7. CRP Course](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/7.-Critical-rendering-path)**
 
 ## Materials:
 **[Async](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/Async-programming)**
