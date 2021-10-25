@@ -18,6 +18,8 @@
 
 **[8. TODO backend](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/8.-TODO-List-BE)**
 
+**[9. TODO client](https://github.com/rolling-scopes-school/RS-Uzbekistan/wiki/9.-TODO-List,-client)**
+
 
 
 ## Materials:
